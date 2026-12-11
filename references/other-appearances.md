@@ -108,7 +108,7 @@ URL：https://neoskeptics.blogspot.com/p/kleinampdei-transcript-truncated.html �
 
 ### 6. Econ 102（Noah Smith、Erik Torenberg，2024-08-29）——未读到
 - 只确认了节目标题（谈 AI 的护城河、风险、SB 1047）和日期，没拿到文字稿或像样的摘要。
-- 相关立场可从 Cheeky Pint（第 12 条）里他对 SB 1047 的回顾补上。
+- 相关立场可从 Cheeky Pint（第 17 条）里他对 SB 1047 的回顾补上。
 
 ---
 
@@ -442,17 +442,13 @@ URL：https://singjupost.com/transcript-anthropic-ceo-dario-amodei-in-conversati
 
 | 来源 | 情况 |
 |---|---|
-| Logan Bartlett Show（2023-10） | 找到节目，文字稿页面全部 403，YouTube 字幕被拦。只有他后来对“10–25%”的自我更正这一条间接信息。个人经历部分（最想要的）没拿到。 |
 | Hard Fork 2023 年那期 | 只确认存在。 |
 | Econ 102（2024-08） | 只确认标题和日期。 |
 | 华尔街日报评论文章全文（2025-01） | 付费墙/403，只有转述。 |
 | 纽约时报评论文章全文（2025-06） | 只有路透社转述。 |
 | Axios 2025-05 原文 | 403，读的是 Fortune 转述。 |
-| Axios 2025-09 活动 | 只找到视频条目。 |
 | 达沃斯 2025 各场完整内容 | 只有 Ars Technica 对华尔街日报访谈的转述。 |
-| 达沃斯 2026 官方转录 | 403，读的是一篇较细的新闻综述。 |
 | Code with Claude 主旨演讲（2025、2026） | 只读到 2025 年记者会的一篇报道。 |
-| Tangen、Douthat | 没逐字读，靠的是对第三方转录页的要点整理（已标【摘要】）。 |
 | 参议院书面证词 PDF | 没单独读，读的是官方听证记录里的口头陈述和问答。 |
 | ChinaTalk 后四分之一、CBS 2026 专访最后约两成、CFR 中被转录截断的几处 | 没读到。 |
 | 搜索中看到但没读的 | 2026-06 Axios（标题称他主张政府应能拦下危险的 AI）；2026-06 一篇题为《Policy on the AI Exponential》的文章（据搜索摘要，他在其中说光靠透明度已经不够，属于他个人文章，归别处）；2026-01 Axios《Behind the Curtain》；CBS Sunday Morning 加长访谈；WSJ Events 一场访谈；Emily Chang《The Circuit》；Anthropic 官方的联合创始人对谈视频。 |

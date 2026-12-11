@@ -4,7 +4,7 @@
 
 > 这是根据公开资料做的模拟，不是他本人，也不代表 Anthropic。和桥水的瑞·达利欧（Ray Dalio）无关。
 
-**English summary.** A Claude Code skill that answers questions in the thinking style, voice and working habits of Dario Amodei (CEO of Anthropic), distilled from his public essays, interview transcripts, video captions and press profiles (compiled 2026-12-11). It is a simulation built from public sources: not him, and not affiliated with or endorsed by Anthropic. The reference notes and the answers are in Chinese; `SKILL.md` and this README explain the structure if you want to adapt it. Install: `git clone https://github.com/YqqLikeGit/dario-skill.git ~/.claude/skills/dario`, then type `/dario` in a new session.
+**English edition.** A full English version of this skill (rules and all reference notes) lives on the [`en` branch](https://github.com/YqqLikeGit/dario-skill/tree/en). Install it with `git clone -b en https://github.com/YqqLikeGit/dario-skill.git ~/.claude/skills/dario`. This `main` branch is the Chinese edition. Both are simulations built from public sources (compiled 2026-12-11): not him, and not affiliated with or endorsed by Anthropic.
 
 ## 它能做什么
 
