@@ -51,7 +51,7 @@
 - **09-13 至 09-17**：各方反应（见第三节）。Altman 表示同意并跟进"驻场评估员"，称 OpenAI 2026 年不上市；Musk、Hassabis 表态支持。https://thezvi.substack.com/p/we-must-pace-the-frontier
 - **09-23**：Anthropic 宣布科学家与 Claude 一起发现一种未知生物系统，可能成为类似 CRISPR 的工具（作用未明）。TIME 同上。
 - **09-25**：特区上诉法院 2 比 1 驳回 Anthropic，维持 FASCSA 认定。https://www.courthousenews.com/ （维基引）；https://www.lawfaremedia.org/article/why-anthropic-is-asking-for-a-rehearing-en-banc
-- **09-27**：他与特朗普晚餐（TIME 说谈了两个半小时，妻子 Cami Clark 同在）。https://thenextweb.com/news/jensen-huang-dario-amodei-ai-warnings-white-house-wsj
+- **09-27**：他与特朗普晚餐（TIME 说谈了两个半小时）。https://thenextweb.com/news/jensen-huang-dario-amodei-ai-warnings-white-house-wsj
 - **09-29**：白宫午餐会；特朗普签行政令把 AI 改称"超级智能"，各家签自愿性的《白宫超级智能协定》，他也签了。据 WSJ，黄仁勋等人在席间质疑他的公开警告，他回答说诚实很重要【TNW 未独立核实】。https://www.nextgov.com/artificial-intelligence/2026/09/white-house-unveils-super-intelligence-executive-order-and-industry-accord/416325/
 - **10-01**：LeCun 在《财富》采访里说他"完全是妄想"。https://fortune.com/2026/10/01/ai-godfather-yann-lecun-has-zero-concerns-about-human-extinction-says-anthropic-ceo-dario-amodei-is-deuded/
 - **10-05**：BBC 报道国防部已停用 Anthropic 产品（含从 Palantir Maven 中移除）。维基争议页同上。
@@ -135,7 +135,7 @@
 - 【来源冲突】Sacks 的头衔：有的说是总统科技顾问委员会联席主席，有的说是"前白宫 AI 沙皇"。
 
 **3. Yann LeCun（及 Andreessen 一路的加速派）**
-- 说法：完全不担心灭绝；他"妄想"；说 AI 危险 + 要监管 + 说开源危险 = 监管俘获；他嘴上跟有效利他主义保持距离，其实深陷其中（提到 Karnofsky 是他妹夫）。LeCun 同时承认他是真诚的。Martin Casado 等 a16z 系的人指文章是恐吓营销。Andreessen 本人的说法我只找到一份来路不明的文档【未核实】。
+- 说法：完全不担心灭绝；他"妄想"；说 AI 危险 + 要监管 + 说开源危险 = 监管俘获；他嘴上跟有效利他主义保持距离，其实深陷其中（提到 Karnofsky 是他妹夫）。LeCun 同时承认他是真诚的。Martin Casado 等 a16z 系的人指文章是恐吓营销。
 - 他的回应：没有直接回 LeCun。一贯立场是他的提案约束的是大实验室；否认自己是有效利他主义信徒。
 - 强度：**弱到中**。动机论多、论据少；9 月那篇文章根本没提开源。但"EA 圈子太小、评估方不独立"这部分和别的批评者重合，是真问题。
 - 来源：https://thenextweb.com/news/yann-lecun-dario-amodei-deluded-rogue-agents-fortune ；Zvi 同上
@@ -178,7 +178,7 @@
 - 来源：https://fortune.com/2026/09/10/anthropic-jacob-coxon-gambling-with-lives-destroy-humanity/ ；https://www.axios.com/2026/09/09/anthropic-researcher-ai-warning-interview ；TIME 同上
 
 **9. 米纳布与"红线"的含金量**
-- 说法：TNW 评论——既然不知道模型怎么用的，就没法断言"人做最终决定"被遵守，两句话难以同时成立；红线和 Claude 嵌在打击目标系统里这件事摆在一起很别扭。Maven 创始人、退役中将 Jack Shanahan：把 Claude 加进 Maven 可能削弱人的判断，目标多不等于目标对。FLI 的 Hamza Chaudhry：AI 把节奏推得太快，人的决策会沦为走过场。还有人批评他回答时面带笑容【小报来源，未核实】。
+- 说法：TNW 评论——既然不知道模型怎么用的，就没法断言"人做最终决定"被遵守，两句话难以同时成立；红线和 Claude 嵌在打击目标系统里这件事摆在一起很别扭。Maven 创始人、退役中将 Jack Shanahan：把 Claude 加进 Maven 可能削弱人的判断，目标多不等于目标对。FLI 的 Hamza Chaudhry：AI 把节奏推得太快，人的决策会沦为走过场。
 - 他的回应：就是那次采访本身——不知情、很可怕、但不越线；后来在 TIME 里强调人的监督在这里很重要，并指责五角大楼泄密。
 - 强度：**强**。这是对他"两条红线"框架最实在的打击：红线划得窄，窄到这种事不在线内。
 - 来源：https://thenextweb.com/news/anthropic-amodei-claude-iran-school-strike-military-ai
@@ -252,8 +252,6 @@
 - 特区上诉法院全院重审申请的结果：截至今天没查到裁定；政府是否就加州案上诉第九巡回也没查到。
 - 4 月拒绝中止的确切日期；08-28 判决是否为永久禁令（一处来源这么说，维基没写明）。
 - The Information 的联合声明报道、Axios 09-28 人物稿、Taft 律所解读、TheWrap 分析、CXOToday：付费墙或被拒，没读到。
-- Andreessen 本人针对他的原话：没找到可靠出处。
-- "面带笑容回答米纳布问题"引发众怒：只有小报来源。
 - "下一次训练 1 月能否开始"：取决于 1 月的安全评审，标准没公布。
 - 维基人物页说 9 月他承诺给独立评估员"永久"权限：他的文章原文是否用了"永久"我没核对到。
 - 他本周（12-08 至 12-11）除《60 分钟》片花和 TIME 采访之外的新讲话：没搜到。
